@@ -1,6 +1,6 @@
 # 살림픽 — 고급 상품 모아보기 (GitHub Pages)
 
-쿠팡 파트너스 YouTube Shorts 채널 **살림픽**(`@살림픽-l8m`, `UCrLl-65uF-qXTdn9ItbCklA`)의 상품 링크 허브입니다.
+쿠팡 파트너스 YouTube Shorts 채널 **살림픽**(`@salimpick1`, `UCrLl-65uF-qXTdn9ItbCklA`)의 상품 링크 허브입니다.
 모바일 우선(최대 폭 560px 에디토리얼 시트)으로 설계된 순수 정적 사이트라 GitHub Pages에 그대로 올리면 됩니다.
 
 - 배포 예정 주소: `https://marux3000-ops.github.io/salimpick-links/` *(저장소 이름이 다르면 `index.html`의 canonical·og:url·og:image 절대 URL도 함께 바꿔 주세요.)*
