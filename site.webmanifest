@@ -1,0 +1,23 @@
+{
+  "name": "살림픽",
+  "short_name": "살림픽",
+  "description": "매일 고른 생활·계절템 핵심 정리",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#121114",
+  "theme_color": "#121114",
+  "icons": [
+    {
+      "src": "assets/favicon.png",
+      "sizes": "64x64",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
