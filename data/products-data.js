@@ -3,6 +3,28 @@
  * HTTP 배포에서는 products.json을 fetch 하고, file:// 직접 열기에서만 이 파일을 사용합니다. */
 window.SALIMPICK_PRODUCTS = [
   {
+    "id": "shifcom-cif-fh04w",
+    "episode": "#03",
+    "date": "2026-12-25",
+    "category": "계절·난방",
+    "title": "시프이컴 PTC 미니 온풍기 CIF-FH04W",
+    "subtitle": "500W 저전력 · 상하 90도 각도 조절 · PTC 세라믹",
+    "highlights": [
+      "500W",
+      "상하 90도",
+      "과열 자동 차단"
+    ],
+    "specNote": "소비전력 500W · 크기 180×140×80mm · 상하 최대 90도 · 표기 사용면적 2㎡ · KC 안전인증 HU071414-18007F",
+    "image": "assets/cif-fh04w.jpg",
+    "imageAlt": "시프이컴 PTC 미니 온풍기 CIF-FH04W 우드 제품 사진",
+    "coupangUrl": "https://link.coupang.com/a/jJJp0YrwnQ",
+    "coupangLabel": "쿠팡에서 자세히 보기",
+    "youtubeUrl": "https://youtube.com/shorts/v6LeXwJPfaU",
+    "youtubePublishAt": "2026-12-25T19:00:00+09:00",
+    "featured": true,
+    "isCollection": false
+  },
+  {
     "id": "han4l-hd700m",
     "episode": "#02",
     "date": "2026-12-24",
@@ -21,7 +43,7 @@ window.SALIMPICK_PRODUCTS = [
     "coupangLabel": "쿠팡에서 자세히 보기",
     "youtubeUrl": "https://youtube.com/shorts/kfE88qOkrC4",
     "youtubePublishAt": "2026-12-24T18:00:00+09:00",
-    "featured": true,
+    "featured": false,
     "isCollection": false
   },
   {
