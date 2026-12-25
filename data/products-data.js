@@ -3,6 +3,28 @@
  * HTTP 배포에서는 products.json을 fetch 하고, file:// 직접 열기에서만 이 파일을 사용합니다. */
 window.SALIMPICK_PRODUCTS = [
   {
+    "id": "kitchenart-kaep-1190nk",
+    "episode": "#04",
+    "date": "2026-12-26",
+    "category": "주방·살림",
+    "title": "키친아트 허브 유리 티포트 1.8L",
+    "subtitle": "유리 용기 · 스테인리스 거름망 · 1,500W",
+    "highlights": [
+      "유리 용기",
+      "1.8L",
+      "자동 전원 차단"
+    ],
+    "specNote": "용량 1.8L 표기 · 눈금 MAX 1.8L~0.5L · 소비전력 1,500W · 유리 용기+스테인리스 거름망(분리형) · 원터치 뚜껑 · 자동 전원 차단 · 보온 기능 없음 · 안전인증 HU072004-22004A(판매처 표기)",
+    "image": "assets/kaep-1190nk.jpg",
+    "imageAlt": "키친아트 허브 유리 티포트 1.8L KAEP-1190NK 제품 사진",
+    "coupangUrl": "https://link.coupang.com/a/jLoULdhqXk",
+    "coupangLabel": "쿠팡에서 자세히 보기",
+    "youtubeUrl": "https://youtube.com/shorts/LdHsWqn5A7I",
+    "youtubePublishAt": "2026-12-26T19:00:00+09:00",
+    "featured": true,
+    "isCollection": false
+  },
+  {
     "id": "shifcom-cif-fh04w",
     "episode": "#03",
     "date": "2026-12-25",
@@ -21,7 +43,7 @@ window.SALIMPICK_PRODUCTS = [
     "coupangLabel": "쿠팡에서 자세히 보기",
     "youtubeUrl": "https://youtube.com/shorts/v6LeXwJPfaU",
     "youtubePublishAt": "2026-12-25T19:00:00+09:00",
-    "featured": true,
+    "featured": false,
     "isCollection": false
   },
   {
