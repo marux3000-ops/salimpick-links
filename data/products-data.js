@@ -58,14 +58,14 @@ window.SALIMPICK_PRODUCTS = [
       "가습량",
       "세척"
     ],
-    "specNote": "한국소비자원 비교공감 제2025-18호 가습기 품질비교 기준",
+    "specNote": "한국소비자원 비교공감 제2025-18호 가습기 품질비교 기준 · 추천 제품: 카프 KF-HM550 (초음파식 5.5L · 상부급수 · 통세척 · 22W)",
     "image": "assets/collection-01.jpg",
     "imageAlt": "겨울 가습기 체크포인트 3가지 가이드 커버",
-    "coupangUrl": "https://link.coupang.com/a/jIpqAhWWDl",
-    "coupangLabel": "쿠팡 가습기 모아보기",
-    "coupangNote": "쿠팡 '가습기' 검색 결과로 연결됩니다",
+    "coupangUrl": "https://link.coupang.com/a/jLeaLzZZdI",
+    "coupangLabel": "쿠팡에서 자세히 보기",
+    "coupangNote": "카프 저소음 통세척 상부급수 무드등 타이머 플로팅 초음파 가습기 5.5L (KF-HM550) 상품 페이지로 연결됩니다",
     "youtubeUrl": "https://youtube.com/shorts/A99fal00IlY",
     "featured": false,
-    "isCollection": true
+    "isCollection": false
   }
 ];
