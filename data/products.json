@@ -1,5 +1,27 @@
 [
   {
+    "id": "sinjimoru-mact-qi22",
+    "episode": "#07",
+    "date": "2026-12-28",
+    "category": "차량·용품",
+    "title": "신지모루 25W Qi2.2 아이스쿨 펠티어 냉각 맥세이프 차량용 무선충전 거치대",
+    "subtitle": "Qi2.2 최대 25W · 펠티어 8W 냉각 · 송풍구 클립",
+    "highlights": [
+      "Qi2.2 25W",
+      "펠티어 쿨링",
+      "송풍구 클립"
+    ],
+    "specNote": "모델명 MACT · Qi2.2 인증(QI-25885) 최대 25W(45W 이상 PD 시거잭 별도 판매 · 호환 기기 조건) · 펠티어 냉각 8W + 3,500RPM 팬(작동음 약 36dB) · N52 자석 · 360° 각도 조절 · 69×46mm · 100g · C to C 케이블 동봉 · LED 링 · 로켓배송 · 가격 변동 가능",
+    "image": "assets/car-magsafe-25w.jpg",
+    "imageAlt": "신지모루 25W Qi2.2 아이스쿨 펠티어 냉각 맥세이프 차량용 무선충전 거치대 제품 사진",
+    "coupangUrl": "https://link.coupang.com/a/jLUpcBo0I0",
+    "coupangLabel": "쿠팡에서 자세히 보기",
+    "youtubeUrl": "https://youtube.com/shorts/l_zNQfmWYY0",
+    "youtubePublishAt": "2026-12-28T20:00:00+09:00",
+    "featured": true,
+    "isCollection": false
+  },
+  {
     "id": "drain-strainer-304",
     "episode": "#06",
     "date": "2026-12-27",
@@ -18,7 +40,7 @@
     "coupangLabel": "쿠팡에서 자세히 보기",
     "youtubeUrl": "https://youtube.com/shorts/EMWfiw1RanE",
     "youtubePublishAt": "2026-12-27T19:00:00+09:00",
-    "featured": true,
+    "featured": false,
     "isCollection": false
   },
   {
