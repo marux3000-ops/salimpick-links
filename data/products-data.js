@@ -3,6 +3,28 @@
  * HTTP 배포에서는 products.json을 fetch 하고, file:// 직접 열기에서만 이 파일을 사용합니다. */
 window.SALIMPICK_PRODUCTS = [
   {
+    "id": "lemade-slicer-6set",
+    "episode": "#05",
+    "date": "2026-12-25",
+    "category": "주방·살림",
+    "title": "르메이드 304 스테인리스 6종 만능 채칼 세트",
+    "subtitle": "304 스테인리스 · 칼날 6종 · 마그넷 교체 · 투명 받침통",
+    "highlights": [
+      "칼날 6종",
+      "304 스테인리스",
+      "투명 받침통"
+    ],
+    "specNote": "크기 290×120×85mm(판매처 표기) · 원산지 중국 · 로켓배송 · 손보호 핸드커버·칼날 보관함 포함 · 가격 변동 가능",
+    "image": "assets/lemade-slicer.jpg",
+    "imageAlt": "르메이드 304 스테인리스 슬라이서 6종 다용도 마그넷 만능 채칼 세트 제품 사진",
+    "coupangUrl": "https://link.coupang.com/a/jLqI7NvYbs",
+    "coupangLabel": "쿠팡에서 자세히 보기",
+    "youtubeUrl": "https://youtube.com/shorts/mzGk06q5txY",
+    "youtubePublishAt": "2026-12-25T21:00:00+09:00",
+    "featured": true,
+    "isCollection": false
+  },
+  {
     "id": "kitchenart-kaep-1190nk",
     "episode": "#04",
     "date": "2026-12-26",
@@ -21,7 +43,7 @@ window.SALIMPICK_PRODUCTS = [
     "coupangLabel": "쿠팡에서 자세히 보기",
     "youtubeUrl": "https://youtube.com/shorts/LdHsWqn5A7I",
     "youtubePublishAt": "2026-12-26T19:00:00+09:00",
-    "featured": true,
+    "featured": false,
     "isCollection": false
   },
   {
