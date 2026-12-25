@@ -1,5 +1,27 @@
 [
   {
+    "id": "drain-strainer-304",
+    "episode": "#06",
+    "date": "2026-12-27",
+    "category": "욕실·살림",
+    "title": "설로비엔 스텐 304 손잡이 배수구 거름망",
+    "subtitle": "스텐 304 · 손잡이 일체형 홈 · 실버 · 2개 구성",
+    "highlights": [
+      "스텐 304",
+      "손잡이 홈",
+      "2개 구성"
+    ],
+    "specNote": "손잡이: 테두리 일체형 손가락 홈 · 실버 · 2개 구성 · 로켓배송 · 가격 변동 가능 · 사이즈·타공 크기는 판매처 표기 미확인",
+    "image": "assets/drain-strainer-304.jpg",
+    "imageAlt": "설로비엔 스텐 304 손잡이 배수구 거름망 2개 제품 사진",
+    "coupangUrl": "https://link.coupang.com/a/jLMp7MnSPk",
+    "coupangLabel": "쿠팡에서 자세히 보기",
+    "youtubeUrl": "https://youtube.com/shorts/EMWfiw1RanE",
+    "youtubePublishAt": "2026-12-27T19:00:00+09:00",
+    "featured": true,
+    "isCollection": false
+  },
+  {
     "id": "lemade-slicer-6set",
     "episode": "#05",
     "date": "2026-12-25",
@@ -18,7 +40,7 @@
     "coupangLabel": "쿠팡에서 자세히 보기",
     "youtubeUrl": "https://youtube.com/shorts/mzGk06q5txY",
     "youtubePublishAt": "2026-12-25T21:00:00+09:00",
-    "featured": true,
+    "featured": false,
     "isCollection": false
   },
   {
