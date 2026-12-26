@@ -1,5 +1,27 @@
 [
   {
+    "id": "duplex-dp-ph70x-footwarmer",
+    "episode": "#08",
+    "date": "2026-12-29",
+    "category": "계절·난방",
+    "title": "듀플렉스 접이식 워머박스 파티션히터 DP-PH70X",
+    "subtitle": "165W 저전력 · 3단 온도 조절 · 3단 접이식 · 무릎담요 포함",
+    "highlights": [
+      "165W 저전력",
+      "3단 온도",
+      "3단 접이식"
+    ],
+    "specNote": "모델명 DP-PH70X · 165W(220V~, 60Hz) · 3단계 온도 조절(표면 기준 약 45/55/65℃) · 3시간 후 자동 전원 차단 · 3단 접이식 파티션형(펼친 크기 약 1000×520mm) · 카본 발열필름 방식 · 구성: 본체·받침대 3개·각도 고정 클립 2개·무릎담요·설명서 · 로켓배송 · 가격 변동 가능",
+    "image": "assets/foot-warmer-dp-ph70x.jpg",
+    "imageAlt": "듀플렉스 접이식 워머박스 파티션히터 DP-PH70X 제품 사진",
+    "coupangUrl": "https://link.coupang.com/a/jM3NgiZPCS",
+    "coupangLabel": "쿠팡에서 자세히 보기",
+    "youtubeUrl": "https://youtube.com/shorts/gRG2gCa9ZrI",
+    "youtubePublishAt": "2026-12-29T20:00:00+09:00",
+    "featured": true,
+    "isCollection": false
+  },
+  {
     "id": "sinjimoru-mact-qi22",
     "episode": "#07",
     "date": "2026-12-28",
@@ -18,7 +40,7 @@
     "coupangLabel": "쿠팡에서 자세히 보기",
     "youtubeUrl": "https://youtube.com/shorts/l_zNQfmWYY0",
     "youtubePublishAt": "2026-12-28T20:00:00+09:00",
-    "featured": true,
+    "featured": false,
     "isCollection": false
   },
   {
