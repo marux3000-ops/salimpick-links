@@ -3,6 +3,28 @@
  * HTTP 배포에서는 products.json을 fetch 하고, file:// 직접 열기에서만 이 파일을 사용합니다. */
 window.SALIMPICK_PRODUCTS = [
   {
+    "id": "hanil-hld-lh702s-carbon-mat",
+    "episode": "#09",
+    "date": "2026-12-30",
+    "category": "계절·난방",
+    "title": "한일의료기 탄소매트 프리미엄 카본매트 HLD-LH702S",
+    "subtitle": "1℃ 단위 35단계 온도 조절 · 15시간 자동 차단 · 150W",
+    "highlights": [
+      "1℃ 단위 조절",
+      "15시간 자동 꺼짐",
+      "15온스 두툼한 솜"
+    ],
+    "specNote": "모델명 HLD-LH702S · 퀸더블 150×200cm · 소비전력 150W(AC 220V) · KC 안전인증 HH071257-26039A · 온도 조절 25~60℃ 1℃ 단위 35단계 · 15시간 자동 전원 차단 · 과열 방지 · 15온스 솜 토퍼형 · 국내 제조 · 세탁: 조절기 분리 후 세탁망 단독, 건조기 사용 금지 · 로켓배송 · 가격 변동 가능",
+    "image": "assets/electric-mat-hld-lh702s.jpg",
+    "imageAlt": "한일의료기 탄소매트 프리미엄 카본매트 HLD-LH702S 제품 사진",
+    "coupangUrl": "https://link.coupang.com/a/jOIAA0brQy",
+    "coupangLabel": "쿠팡에서 자세히 보기",
+    "youtubeUrl": "https://youtube.com/shorts/YSCn1k4g7Ic",
+    "youtubePublishAt": "2026-12-30T19:00:00+09:00",
+    "featured": true,
+    "isCollection": false
+  },
+  {
     "id": "duplex-dp-ph70x-footwarmer",
     "episode": "#08",
     "date": "2026-12-29",
@@ -21,7 +43,7 @@ window.SALIMPICK_PRODUCTS = [
     "coupangLabel": "쿠팡에서 자세히 보기",
     "youtubeUrl": "https://youtube.com/shorts/gRG2gCa9ZrI",
     "youtubePublishAt": "2026-12-29T20:00:00+09:00",
-    "featured": true,
+    "featured": false,
     "isCollection": false
   },
   {
