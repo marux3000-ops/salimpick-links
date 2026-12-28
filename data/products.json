@@ -1,5 +1,27 @@
 [
   {
+    "id": "priom-airfryer-af-black-9l",
+    "episode": "#10",
+    "date": "2026-12-31",
+    "category": "주방·가전",
+    "title": "프리옴 저소음 에어프라이어 9L 대용량 보이는 투명 유리창",
+    "subtitle": "9L 대용량 · 투명창 + 내부 조명 · 80~200℃ 터치 · 1,800W",
+    "highlights": [
+      "9L 대용량",
+      "투명창 + 내부 조명",
+      "80~200℃ 터치"
+    ],
+    "specNote": "모델명 AF-BLACK 9L · 용량 9L 바스켓형 · 소비전력 1,800W(220V~, 60Hz) · 본체 314×401×303mm(손잡이 포함) · 4.2kg · 바스켓 1.5kg · 온도 80~200℃ · 시간 1~90분 · LED 터치 조작 · 자동메뉴 · 전면 투명 유리창 + 내부 조명(왼쪽 한쪽) · 예열 모드 · 분리형 오일 거름망 · 바스켓을 빼면 작동 정지 · 조리 후 자동 쿨링 · 안전확인 HU073264-25002 · 적합성평가 R-R-Gyu-PRO-AF · 소음 평균 약 60dB(판매자 FAQ) · 세척: 물에 담그지 말고 흐르는 물+부드러운 스펀지, 철수세미 금지 · 로켓배송 · 가격 변동 가능",
+    "image": "assets/priom-airfryer-9l.jpg",
+    "imageAlt": "프리옴 저소음 에어프라이어 9L AF-BLACK 9L 제품 사진",
+    "coupangUrl": "https://link.coupang.com/a/jQm6mc0CiG",
+    "coupangLabel": "쿠팡에서 자세히 보기",
+    "youtubeUrl": "https://youtube.com/shorts/_ZYnLNJCVHo",
+    "youtubePublishAt": "2026-12-31T19:00:00+09:00",
+    "featured": true,
+    "isCollection": false
+  },
+  {
     "id": "hanil-hld-lh702s-carbon-mat",
     "episode": "#09",
     "date": "2026-12-30",
@@ -18,7 +40,7 @@
     "coupangLabel": "쿠팡에서 자세히 보기",
     "youtubeUrl": "https://youtube.com/shorts/EpndN85S-Vc",
     "youtubePublishAt": "2026-12-30T19:00:00+09:00",
-    "featured": true,
+    "featured": false,
     "isCollection": false
   },
   {
