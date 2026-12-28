@@ -3,6 +3,30 @@
  * HTTP 배포에서는 products.json을 fetch 하고, file:// 직접 열기에서만 이 파일을 사용합니다. */
 window.SALIMPICK_PRODUCTS = [
   {
+    "id": "winter-home-list-11",
+    "episode": "#11",
+    "date": "2027-01-01",
+    "category": "겨울살림",
+    "title": "겨울 집 만족도 올라간 4가지 — 카본매트·파티션히터·에어프라이어·배수구 거름망",
+    "subtitle": "01 카본매트 · 02 파티션히터 · 03 에어프라이어 9L · 04 스텐 배수구 거름망",
+    "highlights": [
+      "01 카본매트",
+      "02 파티션히터",
+      "03 에어프라이어 9L",
+      "04 배수구 거름망"
+    ],
+    "specNote": "영상에 소개한 4가지 — 1번 한일의료기 프리미엄 카본매트(HLD-LH702S) · 2번 듀플렉스 접이식 파티션히터(DP-PH70X) · 3번 프리옴 저소음 에어프라이어 9L(AF-BLACK 9L) · 4번 설로비엔 스텐 304 손잡이 배수구 거름망(2개). 가격·재고는 변동될 수 있습니다. · 로켓배송",
+    "image": "assets/winter-list-11.jpg",
+    "imageAlt": "겨울 집 만족도 올라간 4가지 — 카본매트·파티션히터·에어프라이어·배수구 거름망",
+    "coupangUrl": "https://link.coupang.com/a/jOIAA0brQy",
+    "coupangLabel": "1번 카본매트 쿠팡에서 보기",
+    "coupangNote": "번호별 쿠팡 링크 — 1번 카본매트 https://link.coupang.com/a/jOIAA0brQy · 2번 파티션히터 https://link.coupang.com/a/jM3NgiZPCS · 3번 에어프라이어 https://link.coupang.com/a/jQm6mc0CiG · 4번 배수구 거름망 https://link.coupang.com/a/jLMp7MnSPk",
+    "youtubeUrl": "https://youtube.com/shorts/b4yoib4-VDc",
+    "youtubePublishAt": "2027-01-01T19:00:00+09:00",
+    "featured": true,
+    "isCollection": true
+  },
+  {
     "id": "priom-airfryer-af-black-9l",
     "episode": "#10",
     "date": "2026-12-31",
@@ -19,9 +43,9 @@ window.SALIMPICK_PRODUCTS = [
     "imageAlt": "프리옴 저소음 에어프라이어 9L AF-BLACK 9L 제품 사진",
     "coupangUrl": "https://link.coupang.com/a/jQm6mc0CiG",
     "coupangLabel": "쿠팡에서 자세히 보기",
-    "youtubeUrl": "https://youtube.com/shorts/_ZYnLNJCVHo",
+    "youtubeUrl": "https://youtube.com/shorts/Q94SAy6sStU",
     "youtubePublishAt": "2026-12-31T19:00:00+09:00",
-    "featured": true,
+    "featured": false,
     "isCollection": false
   },
   {
