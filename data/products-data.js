@@ -21,7 +21,7 @@ window.SALIMPICK_PRODUCTS = [
     "coupangUrl": "https://link.coupang.com/a/jQFSyP2vMy",
     "coupangLabel": "1번 공기청정기 쿠팡에서 보기",
     "coupangNote": "번호별 쿠팡 링크 — 1번 공기청정기 https://link.coupang.com/a/jQFSyP2vMy · 2번 스팀다리미 https://link.coupang.com/a/jQFSAaDMDk · 3번 족욕기 https://link.coupang.com/a/jQFSBEenme · 4번 마사지기 https://link.coupang.com/a/jQFSCW73qC",
-    "youtubeUrl": "https://youtube.com/shorts/GDDsdHjG-7c",
+    "youtubeUrl": "https://youtube.com/shorts/GxASVmJPSlk",
     "youtubePublishAt": "2027-01-01T19:00:00+09:00",
     "featured": true,
     "isCollection": true
