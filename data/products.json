@@ -12,12 +12,32 @@
       "03 습식 족욕기 20L",
       "04 목어깨 마사지기"
     ],
-    "specNote": "영상에 소개한 4가지 — 1번 위닉스 제로S 공기청정기(AZSE430-JWK) · 2번 루니엘 핸디형 진공 흡착 스팀다리미(RNE-8758VS) · 3번 한일전기 습식 스파 족욕기 20L(HFS-50AT) · 4번 휴리아 목 어깨 두드림 마사지기. 가격·재고는 변동될 수 있습니다. · 로켓배송",
+    "specNote": "영상에 소개한 4가지 — 1번 위닉스 제로S 공기청정기(AZSE430-JWK) · 2번 루니엘 핸디형 진공 흡착 스팀다리미(RNE-8758VS) · 3번 한일전기 습식 스파 족욕기 20L(HFS-50AT) · 4번 휴리아 목 어깨 두드림 마사지기.",
     "image": "assets/new4-list-11.jpg",
     "imageAlt": "겨울 집 홈케어 4종 — 공기청정기·진공 스팀다리미·족욕기·목어깨 마사지기",
-    "coupangUrl": "https://link.coupang.com/a/jQFSyP2vMy",
-    "coupangLabel": "1번 공기청정기 쿠팡에서 보기",
-    "coupangNote": "번호별 쿠팡 링크 — 1번 공기청정기 https://link.coupang.com/a/jQFSyP2vMy · 2번 스팀다리미 https://link.coupang.com/a/jQFSAaDMDk · 3번 족욕기 https://link.coupang.com/a/jQFSBEenme · 4번 마사지기 https://link.coupang.com/a/jQFSCW73qC",
+    "coupangNote": "가격·재고는 변동될 수 있습니다. · 로켓배송",
+    "links": [
+      {
+        "num": "01",
+        "label": "위닉스 공기청정기",
+        "url": "https://link.coupang.com/a/jQFSyP2vMy"
+      },
+      {
+        "num": "02",
+        "label": "루니엘 스팀다리미",
+        "url": "https://link.coupang.com/a/jQFSAaDMDk"
+      },
+      {
+        "num": "03",
+        "label": "한일전기 습식 족욕기",
+        "url": "https://link.coupang.com/a/jQFSBEenme"
+      },
+      {
+        "num": "04",
+        "label": "휴리아 목어깨 마사지기",
+        "url": "https://link.coupang.com/a/jQFSCW73qC"
+      }
+    ],
     "youtubeUrl": "https://youtube.com/shorts/GxASVmJPSlk",
     "youtubePublishAt": "2027-01-01T19:00:00+09:00",
     "featured": true,

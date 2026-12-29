@@ -117,6 +117,40 @@
     return ' target="_blank" rel="noopener noreferrer sponsored"';
   }
 
+  function linkNumberPrefix(link) {
+    var n = parseInt(link.num, 10);
+    return Number.isFinite(n) && n > 0 ? n + "번 " : "";
+  }
+
+  // 다중 제품(links 배열)용: 제품마다 누를 수 있는 링크 버튼을 세로로 정돈
+  function renderSpotlightLinks(item) {
+    return (
+      '<div class="cta-list" role="group" aria-label="제품별 쿠팡 링크">' +
+      item.links
+        .map(function (l) {
+          return (
+            '<a class="cta-item" href="' +
+            esc(l.url) +
+            '"' +
+            externalLinkAttrs() +
+            ' aria-label="' +
+            esc(linkNumberPrefix(l) + l.label + " 쿠팡에서 보기") +
+            '">' +
+            '<span class="cta-item-num" aria-hidden="true">' +
+            esc(l.num) +
+            "</span>" +
+            '<span class="cta-item-label">' +
+            esc(l.label) +
+            "</span>" +
+            ARROW_SVG +
+            "</a>"
+          );
+        })
+        .join("") +
+      "</div>"
+    );
+  }
+
   /* ------------------------------------------------------------- data load */
   function loadProducts() {
     var canFetch = window.location.protocol !== "file:" && typeof window.fetch === "function";
@@ -156,6 +190,20 @@
     item.coupangUrl = safeUrl(item.coupangUrl);
     item.coupangLabel = String(item.coupangLabel || "").trim() || "쿠팡에서 자세히 보기";
     item.coupangNote = String(item.coupangNote || "");
+    item.links = Array.isArray(item.links)
+      ? item.links
+          .map(function (l, idx) {
+            l = l && typeof l === "object" ? l : {};
+            var num = String(l.num || "").trim();
+            if (!num) num = (idx + 1 < 10 ? "0" : "") + (idx + 1);
+            return {
+              num: num,
+              label: String(l.label || l.name || "").trim(),
+              url: safeUrl(l.url || l.href)
+            };
+          })
+          .filter(function (l) { return l.url && l.label; })
+      : [];
     item.youtubeUrl = safeUrl(item.youtubeUrl);
     item.youtubePublishAt = item.youtubePublishAt ? String(item.youtubePublishAt) : "";
     item.specNote = String(item.specNote || "");
@@ -170,6 +218,7 @@
         item.subtitle,
         item.highlights.join(" "),
         item.coupangLabel,
+        item.links.map(function (l) { return l.label; }).join(" "),
         item.isCollection ? "모아보기 컬렉션 가이드" : "상품 픽"
       ].join(" ")
     );
@@ -270,7 +319,9 @@
         "</ul>"
       : "";
     var specNote = item.specNote ? '<p class="spec-note">' + esc(item.specNote) + "</p>" : "";
-    var cta = item.coupangUrl
+    var cta = item.links.length
+      ? renderSpotlightLinks(item)
+      : item.coupangUrl
       ? '<div class="cta-row"><a class="cta-primary" href="' +
         esc(item.coupangUrl) +
         '"' +
@@ -341,7 +392,27 @@
           .join("") +
         "</div>"
       : "";
-    var cta = item.coupangUrl
+    var cta = item.links.length
+      ? '<div class="pick-links" role="group" aria-label="제품별 쿠팡 링크">' +
+        item.links
+          .map(function (l) {
+            return (
+              '<a class="cta-compact" href="' +
+              esc(l.url) +
+              '"' +
+              externalLinkAttrs() +
+              ' aria-label="' +
+              esc(linkNumberPrefix(l) + l.label + " 쿠팡에서 보기") +
+              '"><span>' +
+              esc(l.num + " " + l.label) +
+              "</span>" +
+              ARROW_SVG +
+              "</a>"
+            );
+          })
+          .join("") +
+        "</div>"
+      : item.coupangUrl
       ? '<a class="cta-compact" href="' +
         esc(item.coupangUrl) +
         '"' +

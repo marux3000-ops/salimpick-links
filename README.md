@@ -47,9 +47,10 @@ salimpick-links/
 | `specNote` | – | 수치의 기준을 밝히는 작은 각주 (예: "스펙 표기 기준") |
 | `image` | ✓ | `assets/...` 상대 경로 (이미지가 정말 없을 때만 `null`) |
 | `imageAlt` | – | 이미지 대체 텍스트 |
-| `coupangUrl` | ✓ | 쿠팡 파트너스 단축 링크 `https://link.coupang.com/a/...` |
+| `coupangUrl` | ✓* | 쿠팡 파트너스 단축 링크 `https://link.coupang.com/a/...` (*1개 상품 카드. 다중 상품은 `links` 사용) |
 | `coupangLabel` | – | CTA 문구 (기본 `쿠팡에서 자세히 보기`) |
-| `coupangNote` | – | 링크 성격 안내 (예: 검색 결과로 연결) |
+| `coupangNote` | – | 링크 성격 안내 (예: 검색 결과로 연결). 생 URL은 넣지 말고 짧은 안내 문구만 |
+| `links` | – | 다중 상품용 배열 `[{ "num": "01", "label": "위닉스 공기청정기", "url": "https://link.coupang.com/a/..." }]`. 있으면 단일 CTA 대신 제품별 링크 버튼이 표시됨 (`coupangUrl` 대체) |
 | `youtubeUrl` | – | 쇼츠 URL `https://youtube.com/shorts/<id>` |
 | `youtubePublishAt` | – | 예약 공개 시각 ISO 8601 (예: `2026-12-25T18:00:00+09:00`). 그 시각 전에는 링크 옆에 "공개 예정" 안내가 자동 표시됩니다. |
 | `featured` | ✓ | `true`면 맨 위 **오늘의 픽** 스포트라이트 카드로 표시. 가장 최신 1개에만 `true`를 두는 것을 권장합니다. |

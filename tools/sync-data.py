@@ -20,7 +20,7 @@ BASE = Path(__file__).resolve().parent.parent
 SRC = BASE / "data" / "products.json"
 DST = BASE / "data" / "products-data.js"
 
-REQUIRED = ("id", "episode", "date", "category", "title", "image", "coupangUrl")
+REQUIRED = ("id", "episode", "date", "category", "title", "image")
 
 
 def main() -> int:
@@ -50,6 +50,20 @@ def main() -> int:
         if iid in seen_ids:
             errors.append(f"[{idx}] id 중복: {iid}")
         seen_ids.add(iid)
+
+        # 단일 상품은 coupangUrl, 다중 상품(#11 등)은 links 배열(각 항목 label+url) 중 하나는 있어야 합니다.
+        coupang_url = item.get("coupangUrl")
+        links = item.get("links")
+        if isinstance(links, list) and len(links) > 0:
+            for lidx, link in enumerate(links):
+                if not isinstance(link, dict):
+                    errors.append(f"[{idx}] links[{lidx}] 항목이 객체가 아닙니다.")
+                    continue
+                for key in ("label", "url"):
+                    if not str(link.get(key) or "").strip():
+                        errors.append(f"[{idx}] links[{lidx}].{key} 값이 비어 있습니다.")
+        elif not coupang_url:
+            errors.append(f"[{idx}] 'coupangUrl' 또는 'links' 값이 비어 있습니다.")
 
     if errors:
         print("[sync-data] 검증 실패:", file=sys.stderr)

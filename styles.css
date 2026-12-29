@@ -569,6 +569,78 @@ button {
   transform: translateY(0) scale(0.992);
 }
 
+/* 다중 제품(links 배열) — 제품별 링크 버튼 */
+.cta-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 18px;
+}
+
+.cta-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 50px;
+  padding: 10px 14px;
+  border: 1px solid rgba(226, 185, 123, 0.34);
+  border-radius: 14px;
+  background: linear-gradient(180deg, rgba(226, 185, 123, 0.15), rgba(226, 185, 123, 0.07));
+  color: #f5d8ab;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: -0.005em;
+  line-height: 1.32;
+  transition: background 0.2s, border-color 0.2s, color 0.2s, transform 0.18s var(--ease-out);
+}
+
+.cta-item-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: 30px;
+  height: 30px;
+  border: 1px solid rgba(226, 185, 123, 0.32);
+  border-radius: 999px;
+  background: rgba(10, 9, 12, 0.35);
+  color: #e8c48d;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  line-height: 1;
+}
+
+.cta-item-label {
+  flex: 1 1 auto;
+  min-width: 0;
+  text-align: left;
+}
+
+.cta-item .arrow-ico {
+  flex: none;
+  color: var(--gold);
+  opacity: 0.9;
+  transition: transform 0.2s var(--ease-out);
+}
+
+@media (hover: hover) {
+  .cta-item:hover {
+    border-color: rgba(226, 185, 123, 0.6);
+    background: linear-gradient(180deg, rgba(226, 185, 123, 0.26), rgba(226, 185, 123, 0.13));
+    color: #ffe9c6;
+  }
+
+  .cta-item:hover .arrow-ico {
+    transform: translate(2px, -2px);
+  }
+}
+
+.cta-item:active {
+  transform: scale(0.992);
+}
+
 .spot-secondary {
   display: flex;
   align-items: center;
@@ -946,6 +1018,13 @@ button {
   margin-top: 10px;
 }
 
+.pick-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  width: 100%;
+}
+
 .cta-compact {
   display: inline-flex;
   align-items: center;
@@ -1251,6 +1330,12 @@ button {
     padding: 6px 9px;
     font-size: 11px;
     white-space: nowrap;
+  }
+
+  .cta-item {
+    gap: 8px;
+    padding: 9px 11px;
+    font-size: 13px;
   }
 
   .pick-video {
