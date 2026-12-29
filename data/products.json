@@ -1,5 +1,27 @@
 [
   {
+    "id": "beprocell-lamuskincare-01",
+    "episode": "#12",
+    "date": "2027-01-02",
+    "category": "뷰티·홈케어",
+    "title": "비프록셀 갈바닉 고주파 마사지기 LED EMS (LAMUSKINCARE-01)",
+    "subtitle": "갈바닉 · EMS · 고주파(RF) 3모드 · 강도 5단계 · LED 레드라이트 · 105g",
+    "highlights": [
+      "3모드 (갈바닉·EMS·RF)",
+      "강도 5단계 · 레드 LED",
+      "105g · USB-C 충전"
+    ],
+    "specNote": "모델명 LAMUSKINCARE-01 · 3가지 모드(갈바닉 BST · EMS 저주파 · RF 고주파) · 강도 5단계 · LED 레드라이트 · 무게 105g · 크기 39×37×150mm · DC 3.7V 1000mAh · USB-C 충전 · 완충 2시간 · 사용 시간 60분 · 대한민국 제조 · KC 인증 R-R-LaM-LAMUSKINCARE01 · 로켓배송 · 가격 변동 가능",
+    "image": "assets/beprocell-lamuskincare-01.jpg",
+    "imageAlt": "비프록셀 갈바닉 고주파 마사지기 LED EMS LAMUSKINCARE-01 제품 사진",
+    "coupangUrl": "https://link.coupang.com/a/jR2i1an9Hw",
+    "coupangLabel": "쿠팡에서 자세히 보기",
+    "youtubeUrl": "https://youtube.com/shorts/7L1qNV8T22Q",
+    "youtubePublishAt": "2027-01-02T19:00:00+09:00",
+    "featured": true,
+    "isCollection": false
+  },
+  {
     "id": "winter-home-list-11",
     "episode": "#11",
     "date": "2027-01-01",
@@ -40,7 +62,7 @@
     ],
     "youtubeUrl": "https://youtube.com/shorts/GxASVmJPSlk",
     "youtubePublishAt": "2027-01-01T19:00:00+09:00",
-    "featured": true,
+    "featured": false,
     "isCollection": true
   },
   {
