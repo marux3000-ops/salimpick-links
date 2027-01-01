@@ -3,6 +3,28 @@
  * HTTP 배포에서는 products.json을 fetch 하고, file:// 직접 열기에서만 이 파일을 사용합니다. */
 window.SALIMPICK_PRODUCTS = [
   {
+    "id": "vokoto-led-mask-a093",
+    "episode": "#17",
+    "date": "2027-01-03",
+    "category": "뷰티·홈케어",
+    "title": "보코토 LED 마스크 (A093 · 화이트)",
+    "subtitle": "레드 635nm · 블루 425nm 3모드 · LED 64개 · 모드당 10분 · USB 충전식",
+    "highlights": [
+      "레드·블루 3모드 (635·425nm)",
+      "LED 64개 · 모드당 10분 자동 종료",
+      "USB 충전 · KC 인증 · 2년 품질보증"
+    ],
+    "specNote": "모델 led마스크 A093 · 레드 635nm · 블루 425nm · 레드+블루 3가지 모드 · LED 64개 · 안면 착용형(눈 보호 가림막) · 모드당 10분 · 1회 30분 이내 · 주 3~5회 권장 · USB 충전식 · 정격 5V 2A · KC 인증 R-R-CUMU-A093 · 2년 품질보증 · 원산지 중국 · 로켓배송 · 가격 변동 가능",
+    "image": "assets/vokoto-led-mask-a093.jpg",
+    "imageAlt": "보코토 LED 마스크 A093 화이트 제품 사진",
+    "coupangUrl": "https://link.coupang.com/a/jXI0Z6fxoO",
+    "coupangLabel": "쿠팡에서 자세히 보기",
+    "youtubeUrl": "https://youtube.com/shorts/al0av8KWvoo",
+    "youtubePublishAt": "2027-01-03T21:00:00+09:00",
+    "featured": true,
+    "isCollection": false
+  },
+  {
     "id": "beprocell-lamuskincare-01",
     "episode": "#12",
     "date": "2027-01-02",
@@ -21,7 +43,7 @@ window.SALIMPICK_PRODUCTS = [
     "coupangLabel": "쿠팡에서 자세히 보기",
     "youtubeUrl": "https://youtube.com/shorts/7L1qNV8T22Q",
     "youtubePublishAt": "2027-01-02T19:00:00+09:00",
-    "featured": true,
+    "featured": false,
     "isCollection": false
   },
   {
